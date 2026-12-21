@@ -20,7 +20,7 @@
     "leaflet.fullscreen": "^4.0.0",
     "lucide-react": "^0.456.0",
     "next": "^15.5.29",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "react": "19.2.9",
     "react-dom": "19.2.9",
     "react-leaflet": "^5.0.0",
